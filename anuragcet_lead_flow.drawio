@@ -1,0 +1,73 @@
+<mxfile host="app.diagrams.net" modified="2025-11-04T09:00:00.000Z" agent="ChatGPT Diagram Generator" version="24.8.1" editor="draw.io">
+  <diagram id="anuragcet_lead_flow" name="AnuragCET Lead Flow">
+    <mxGraphModel dx="1800" dy="1200" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2000" pageHeight="1400" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Entry Sources -->
+        <mxCell id="DigitalAds" value="Digital Ads (Meta / Google / Landing Pages)" style="rounded=1;fillColor=#cce5ff;strokeColor=#1c4587;whiteSpace=wrap;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="200" y="80" width="230" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="Outreach" value="Outreach / Bulk Uploads (Partners, Schools, WhatsApp)" style="rounded=1;fillColor=#fff2cc;strokeColor=#bf9000;whiteSpace=wrap;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="200" y="190" width="230" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="Walkin" value="Walk-in Leads (Campus / School Events)" style="rounded=1;fillColor=#d9ead3;strokeColor=#38761d;whiteSpace=wrap;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="200" y="300" width="230" height="70" as="geometry"/>
+        </mxCell>
+
+        <!-- Central CRM -->
+        <mxCell id="CRM" value="CAMPX CRM (All Leads Enter Here)" style="rounded=1;fillColor=#ddebf7;strokeColor=#2f5597;fontSize=14;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="600" y="180" width="260" height="80" as="geometry"/>
+        </mxCell>
+
+        <!-- AI Caller -->
+        <mxCell id="AICaller" value="AI Caller (VAPI) – Qualifies Bulk Leads" style="rounded=1;fillColor=#f4cccc;strokeColor=#990000;fontSize=14;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="950" y="80" width="250" height="70" as="geometry"/>
+        </mxCell>
+
+        <!-- Calling Team -->
+        <mxCell id="CallTeam" value="Calling Team (CAMPX Dialer)" style="rounded=1;fillColor=#fce5cd;strokeColor=#b45f06;fontSize=14;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="950" y="190" width="250" height="70" as="geometry"/>
+        </mxCell>
+
+        <!-- Counselling Team -->
+        <mxCell id="CounselTeam" value="Counselling Team (On-Campus / Virtual)" style="rounded=1;fillColor=#d9ead3;strokeColor=#38761d;fontSize=14;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="950" y="300" width="250" height="70" as="geometry"/>
+        </mxCell>
+
+        <!-- Application -->
+        <mxCell id="AppForm" value="AUCET Application & Payment Portal (₹500)" style="rounded=1;fillColor=#f3f3f3;strokeColor=#666666;fontSize=14;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="190" width="270" height="70" as="geometry"/>
+        </mxCell>
+
+        <!-- Admission -->
+        <mxCell id="Admission" value="Admission Confirmed / Hold / Not Joined" style="rounded=1;fillColor=#e2efd9;strokeColor=#274e13;fontSize=14;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="1650" y="190" width="260" height="70" as="geometry"/>
+        </mxCell>
+
+        <!-- Feedback & Reports -->
+        <mxCell id="Feedback" value="Feedback & Data Hygiene Reports (No Disposition / Uncalled / Missing Data)" style="rounded=1;fillColor=#fff2cc;strokeColor=#7f6000;fontSize=13;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="350" width="610" height="90" as="geometry"/>
+        </mxCell>
+
+        <!-- Arrows -->
+        <mxCell id="e1" edge="1" parent="1" source="DigitalAds" target="CRM"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="Outreach" target="CRM"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="Walkin" target="CRM"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="CRM" target="AICaller"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="CRM" target="CallTeam"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="CRM" target="CounselTeam"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="CallTeam" target="AppForm"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="AppForm" target="Admission"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="Admission" target="Feedback"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="CounselTeam" target="Admission"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="AICaller" target="CallTeam"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="Feedback" target="CRM"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
